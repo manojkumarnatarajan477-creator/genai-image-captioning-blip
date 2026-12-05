@@ -20,9 +20,9 @@ Define a Python function to accept an uploaded image, send it to the Gemini mode
 
 ###
 PROGRAM:
-```
+```py
 
-!pip install -q gradio pillow google-genai
+
 
 import os
 import gradio as gr
